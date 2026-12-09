@@ -39,7 +39,23 @@ export const pillars: Pillar[] = [
     cta: "Discuss your build",
     services: [
       {
-        code: "W",
+    code: "P",
+    name: "POS & Inventory Management Systems",
+    summary:
+      "Custom point-of-sale and inventory management systems for retail, wholesale and distribution businesses.",
+    features: [
+      "Sales, purchases and inventory tracking",
+      "Multi-branch and multi-user management",
+      "Stock transfers and inventory reporting",
+      "Customer accounts, credit and payment tracking",
+      "M-Pesa and payment integrations",
+      "Business performance reports and analytics",
+    ],
+  },
+
+
+	{
+	code: "W",
         name: "Website Development",
         summary: "Responsive, fast and SEO-ready sites that turn visitors into customers.",
         features: [
